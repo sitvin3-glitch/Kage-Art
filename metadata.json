@@ -1,0 +1,6 @@
+{
+  "name": "Warung Nusantara — Sistem Pemesanan & Kasir Restoran",
+  "description": "Aplikasi pemesanan makanan restoran berbasis web (HTML, CSS, JavaScript murni + LocalStorage) lengkap dengan halaman pelanggan QR meja, pembayaran QRIS, panel dapur, panel kasir, dan panel owner dengan analisis modal & laba.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
